@@ -13,3 +13,7 @@ I heavily referenced [this gist](https://gist.github.com/citruz/9896cd6fb63288ac
 ## Testing
 This has been validated on Darwin Apple Sillicon.
 YMMV on other systems (and in general).
+
+## License
+
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0, SPDX `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE).
